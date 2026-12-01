@@ -588,7 +588,7 @@ Research groups, utilities, engineering companies, and students working on relat
 The underlying district-heating dimensioning approach is related to:
 
 **Tol, H. I. (2015).** *District Heating in Areas with Low Energy Houses – Detailed Analysis of District Heating Systems Based on Low Temperature Operation and Use of Renewable Energy.* PhD thesis, Technical University of Denmark.  
-https://orbit.dtu.dk/en/publications/district-heating-in-areas-with-low-energy-houses-detailed-analysi
+[https://orbit.dtu.dk/en/publications/district-heating-in-areas-with-low-energy-houses-detailed-analysi](https://orbit.dtu.dk/en/publications/district-heating-in-areas-with-low-energy-houses-detailed-analysi/)
 
 **Tol, H. I., & Svendsen, S. (2012).** Improving the dimensioning of piping networks and network layouts in low-energy district heating systems connected to low-energy buildings: A case study in Roskilde, Denmark. *Energy, 38*(1), 276–290.  
 https://doi.org/10.1016/j.energy.2011.12.002
