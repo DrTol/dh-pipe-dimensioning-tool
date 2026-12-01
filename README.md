@@ -52,8 +52,8 @@ It is deliberately a **reduced-complexity steady-state dimensioning tool**, rath
 
 The tool considers separate reference loads for:
 
-- space heating, \(Q_{\mathrm{SH}}\); and
-- domestic hot water, \(Q_{\mathrm{DHW}}\).
+- space heating, Q<sub>SH</sub>; and
+- domestic hot water, Q<sub>DHW</sub>.
 
 For each load component, the reference mass flow is determined from the corresponding supply/return enthalpy difference:
 
@@ -73,7 +73,7 @@ h(T)
 \qquad [\mathrm{kJ/kg}],
 ```
 
-with temperature \(T\) expressed in °C.
+with temperature T expressed in °C.
 
 Because 1 kW = 1 kJ/s, dividing the thermal load in kW by the specific enthalpy difference in kJ/kg directly gives mass flow in kg/s.
 
@@ -86,7 +86,7 @@ This allows the two design-flow contributions to be evaluated independently befo
 
 ### 2. Simultaneity factors
 
-The design flow on a main-pipe segment depends on the number of downstream reference consumers, denoted here by \(N\).
+The design flow on a main-pipe segment depends on the number of downstream reference consumers, denoted here by N.
 
 For space heating, the implemented simultaneity factor is
 
@@ -166,7 +166,7 @@ L_{\mathrm{crit}}
 \right),
 ```
 
-where \(\mathcal{P}_j\) is the main-pipe path from the source to leaf \(j\).
+where P<sub>j</sub> is the main-pipe path from the source to leaf j.
 
 The available differential pressure for the distribution network is
 
@@ -210,7 +210,7 @@ For detailed design, this assumption should be checked against the actual supply
 
 ## Reynolds number and flow regime
 
-For a circular pipe with inner diameter \(D\), the Reynolds number is calculated as
+For a circular pipe with inner diameter D, the Reynolds number is calculated as
 
 ```math
 Re
@@ -221,9 +221,9 @@ Re
 
 where:
 
-- \(\dot{m}\) is mass flow [kg/s];
-- \(D\) is inner diameter [m]; and
-- \(\mu\) is dynamic viscosity [Pa·s].
+- ṁ is mass flow [kg/s];
+- D is inner diameter [m]; and
+- μ is dynamic viscosity [Pa·s].
 
 The current implementation uses fixed water properties representative of approximately 70 °C:
 
@@ -279,7 +279,7 @@ For turbulent flow, the Darcy friction factor is based on the Colebrook relation
 \right),
 ```
 
-where \(\varepsilon/D\) is relative roughness.
+where ε/D is relative roughness.
 
 Rather than solving this implicit equation with a generic iterative root finder, the code implements the efficient method proposed by **Didier Clamond**. The <code>friction_iters</code> argument controls the number of refinement iterations and defaults to 2.
 
@@ -532,7 +532,7 @@ The current version assumes:
 - constant water properties in the hydraulic calculation;
 - full circular pipes;
 - Darcy-Weisbach friction;
-- laminar friction factor \(64/Re\);
+- laminar friction factor 64/Re;
 - turbulent friction factor obtained through the Clamond solution of Colebrook;
 - discrete diameter selection from a user-supplied catalogue; and
 - main and service pipes dimensioned as separate classes.
